@@ -14,6 +14,8 @@ anydesk
 appflowy
 appimagelauncher
 aptakube
+aster-mail
+asyar
 atom
 atomic
 audio-recorder
@@ -28,9 +30,11 @@ bcompare
 beekeeper-studio
 beersmith3
 beszel-agent
+biopass
 bitwarden
 bitwig-studio
 blanket
+bleachbit
 blockbench
 bottom
 brave-browser
@@ -43,14 +47,18 @@ caddy
 caprine
 #cawbird
 chatgpt
+cherrystudio
 chezmoi
 chronograf
+cinny
 clamav
 clockify
 cloudflare-warp
 code
 codium
 #com.github.tkashkin.gamehub
+compress-o
+coolercontrol
 copyq
 cosign
 cronopete
@@ -87,6 +95,7 @@ duf
 duplicati
 dustracing2d
 eaglemode
+edrawmax
 eduvpn-client
 elecwhat
 element-desktop
@@ -97,6 +106,7 @@ ente
 enteauth
 episteme
 episteme-oss
+equibop
 espanso
 espanso-wayland
 eversticky
@@ -137,6 +147,7 @@ gb-studio
 gcm
 getnf
 gh
+ghost-downloader
 #gifski
 git-butler
 git-delta
@@ -158,6 +169,7 @@ goreleaser-pro
 #gotop
 gpu-viewer
 gram
+gridcraft
 grub-customizer
 grype
 haguichi
@@ -168,6 +180,7 @@ helmwave
 hermes-desktop
 heroic
 #homeassistant-supervised
+httptoolkit
 hugo
 hydralauncher
 hyper
@@ -183,12 +196,13 @@ influxdb
 influxdb2
 influxdb2-cli
 inkscape
-input-leap
+#input-leap
 input-remapper
 insomnia
 insync
 ipscan
 ipfs-desktop
+iptvnator
 irccloud-desktop
 iriunwebcam
 ivpn-ui
@@ -201,6 +215,7 @@ jellyfin
 jellyfin-media-player
 jexiftoolgui
 jitsi-meet-electron
+jtk
 jupyterlab-desktop
 k9s
 kapacitor
@@ -208,6 +223,7 @@ kdiskmark
 keepassxc
 keybase
 keymapper
+komi-store
 kopia-ui
 koodo-reader
 koreader
@@ -222,11 +238,15 @@ lens
 libation
 libreoffice
 librewolf
+lightning
 linux-assistant
 linuxtoys
 limoji
+limusic
 littlesnitch
 localsend
+lookout
+lorenz
 lsd
 ludo
 lutris
@@ -247,6 +267,8 @@ min
 minigalaxy
 minikube
 mise
+misterdownloadmanager
+mongodb-compass
 motrix
 mpdevil
 mpris-miniplayer
@@ -263,6 +285,7 @@ mypass
 nala
 naps2
 navidrome
+nectarlink
 nekoray
 nemo-mediainfo-tab
 neo4j
@@ -273,6 +296,7 @@ nexis
 nextcloud-desktop
 nextpad-plus-plus
 nfpm
+nicebucket
 nodejs
 nomad
 nordvpn
@@ -294,8 +318,10 @@ onlyoffice-desktopeditors
 openaudible
 openboardview
 opencode
+openpets
 openrazer-meta
 openrgb
+opentabletdriver
 opera-stable
 os-agent
 ov
@@ -303,9 +329,12 @@ p3x-onenote
 pandoc
 papirus-folders
 papirus-icon-theme
+paseo
+pdfcraft
 pdfsam-basic
 pdfsam-visual
 peazip
+per-mark
 pet
 #picocrypt-gui
 picocrypt-ng
@@ -322,9 +351,10 @@ portmaster
 powershell
 prelora-desktop
 protonmail-bridge
-protonvpn
+#protonvpn
 proton-authenticator
 proton-pass
+proton-vpn-gnome-desktop
 publii
 pulsar
 pulse-sms
@@ -336,6 +366,7 @@ quickgui
 rambox
 rapid-raw
 rclone
+r-clone-manager
 rclone-ui
 rcloneview
 readest
@@ -358,6 +389,7 @@ sidra
 signal-desktop
 simplenote
 simple-pwgen
+simplex
 siyuan
 skypeforlinux
 slack-desktop
@@ -378,6 +410,7 @@ starcal3
 steampipe
 stirling-pdf
 strawberry
+stream-gui-rs
 stream-sprout
 #stremio
 sublime-merge
@@ -391,6 +424,7 @@ syncthing
 synology-drive
 system-monitoring-center
 systemd-manager-tui
+t3code
 tabby-terminal
 tailcat
 tailscale
@@ -405,6 +439,7 @@ termius-app
 termix
 terraform
 terratactician-expandoria
+tesseract-matrix
 texworks
 tezos-baking
 thinlinc-client
@@ -414,6 +449,7 @@ tidal-hifi
 tinygo
 tixati
 tlrc
+toe-rings
 tofu
 tonelib-bassdrive
 tonelib-gfx
@@ -443,7 +479,9 @@ vfox
 virtualbox-7.1
 virtualbox-7.2
 vivaldi-stable
+voxtype
 vuescan
+vynody
 wasistlos
 waterfox-g-kde
 wavebox
@@ -462,6 +500,8 @@ winehq-devel
 winehq-stable
 winehq-staging
 wire-desktop
+wordcraft
+xdm-app
 xemu
 xnconvert
 xnview
@@ -471,6 +511,7 @@ youtube-music
 #yq
 ytdownloader
 yubikey-manager
+zapfast
 zapzap
 zenith
 zettlr
